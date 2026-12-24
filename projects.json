@@ -490,6 +490,12 @@
       "description": "Reads environment variables with .env file fallback, or parses .env text directly, with a small CLI to get, set and run."
     },
     {
+      "name": "blood-earcut",
+      "category": "Libraries",
+      "url": "https://github.com/lassenordahl/blood-earcut",
+      "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
+    },
+    {
       "name": "blood-font-raster",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-font-raster",
@@ -608,6 +614,12 @@
       "category": "Libraries",
       "url": "https://github.com/orkuhh/bloodrdp",
       "description": "An early pre-alpha Remote Desktop Protocol client library, with an example viewer. Its cryptography is unaudited."
+    },
+    {
+      "name": "bloodvh",
+      "category": "Libraries",
+      "url": "https://github.com/lassenordahl/bloodvh",
+      "description": "A mesh BVH for raycasts, mouse picking, closest points and collision tests, with scenes of many meshes and a browser demo."
     },
     {
       "name": "blu",
