@@ -918,16 +918,64 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "blood-actionlint",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-actionlint",
+      "description": "Checks GitHub Actions workflow files, with actionlint's messages. Written in Blood."
+    },
+    {
+      "name": "blood-apidiff",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-apidiff",
+      "description": "Compares two versions of a Blood package and reports which API changes break its users, with rules checked against the compiler. Written in Blood."
+    },
+    {
+      "name": "blood-compat",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-compat",
+      "description": "Type-checks community projects with several Blood releases and compares the results, to show which ones a new release broke."
+    },
+    {
       "name": "blood-flake",
       "category": "Tooling",
       "url": "https://github.com/itsethandev/blood-flake",
       "description": "A Nix flake for the Blood compiler and standard library on x86-64 Linux."
     },
     {
+      "name": "blood-hadolint",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-hadolint",
+      "description": "Finds common mistakes in Dockerfiles, using hadolint's rule codes. Written in Blood."
+    },
+    {
+      "name": "blood-load",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-load",
+      "description": "Load-tests an HTTP server and reports requests per second, latency percentiles and errors. Written in Blood."
+    },
+    {
+      "name": "blood-lychee",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-lychee",
+      "description": "Finds broken links between files and headings in Markdown, without using the network. Written in Blood."
+    },
+    {
       "name": "blood-repl",
       "category": "Tooling",
       "url": "https://github.com/MoviaQ/blood-repl",
       "description": "An interactive REPL for Blood: evaluates expressions, lets and top-level items one line at a time through blood run."
+    },
+    {
+      "name": "blood-repocheck",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-repocheck",
+      "description": "Checks workflows, Dockerfiles and Markdown links of a repository in one run. Written in Blood."
+    },
+    {
+      "name": "blood-watchexec",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-watchexec",
+      "description": "Runs a command again whenever files change, and restarts servers. Written in Blood."
     },
     {
       "name": "BloodC",
