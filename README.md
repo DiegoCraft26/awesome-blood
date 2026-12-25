@@ -24,14 +24,14 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/Hona/marrow"><b>Marrow</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="60 stars"> <b>60</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=3cac28af7e02" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.3.8</code> today</sub><br>
+<sub><code>v0.3.9</code> today</sub><br>
 <sub>A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ryuzcorp/blade"><img src="https://raw.githubusercontent.com/ryuzcorp/blade/HEAD/docs/logo.svg" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/ryuzcorp/blade"><b>BLADE</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="17 stars"> <b>17</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=ecc97dce80bb" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=3b4cdae6fde3" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps in PsychoScript, on one machine or on several sharing an S3 bucket.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -190,7 +190,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/ryuzcorp/blade"><img src="https://raw.githubusercontent.com/ryuzcorp/blade/HEAD/docs/logo.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/ryuzcorp/blade"><b>BLADE</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="17 stars"> <b>17</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=ecc97dce80bb" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=3b4cdae6fde3" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps in PsychoScript, on one machine or on several sharing an S3 bucket.</sub>
 </td>
 </tr>
@@ -581,7 +581,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/Hona/marrow"><b>Marrow</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="60 stars"> <b>60</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=3cac28af7e02" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.3.8</code> today</sub><br>
+<sub><code>v0.3.9</code> today</sub><br>
 <sub>A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric.</sub>
 </td>
 </tr>
@@ -691,7 +691,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/erkamyaman/blood-native"><img src="https://raw.githubusercontent.com/erkamyaman/blood-native/HEAD/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/erkamyaman/blood-native"><b>Blood Native</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="220 stars"> <b>220</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="223 stars"> <b>223</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-native.png?v=02f37caa653d" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.2.1</code> today</sub><br>
 <sub>An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native&#x27;s renderer, and Expo runs and builds the app.</sub>
@@ -884,7 +884,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/baronunread/blood-oath"><img src="https://raw.githubusercontent.com/baronunread/blood-oath/HEAD/docs/public/favicon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/baronunread/blood-oath"><b>blood-oath</b></a><br>
-<img src="assets/drops/drop-dried.png" height="44" align="middle" alt="7 stars"> <b>7</b><br>
+<img src="assets/drops/drop-dark.png" height="44" align="middle" alt="10 stars"> <b>10</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-oath.png?v=691208066d18" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Accounts and sign-in for Blood apps, in the spirit of Better Auth: passwords, sessions and GitHub sign-in in your own SQLite or PostgreSQL. Early, not for production.</sub>
 </td>
@@ -1072,7 +1072,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/Den1zzDev/gdblood"><img src="https://raw.githubusercontent.com/Den1zzDev/gdblood/HEAD/assets/gdblood.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Den1zzDev/gdblood"><b>gdblood</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="1 star"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/gdblood.png?v=9b4d0973bdad" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/gdblood.png?v=321a3d093695" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8.</sub>
 </td>
 </tr>
@@ -1163,7 +1163,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/psychoscript/tree/HEAD/blood"><img src="https://raw.githubusercontent.com/anomalyco/psychoscript/HEAD/website/site/art/favicon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/psychoscript/tree/HEAD/blood"><b>PsychoScript</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="903 stars"> <b>903</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="904 stars"> <b>904</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/psychoscript.png?v=60e3376fcd75" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.21.0</code> 2d ago</sub><br>
 <sub>The pure-Blood version of Anomaly&#x27;s confined, resumable JavaScript interpreter, with a CLI and C library.</sub>
@@ -1172,7 +1172,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/michidk/pulse"><img src="https://raw.githubusercontent.com/michidk/pulse/HEAD/site/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/michidk/pulse"><b>Pulse</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="1 star"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/pulse.png?v=a36cd9f16860" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/pulse.png?v=46a8b94a825e" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse.</sub>
 </td>
 </tr>
@@ -1264,7 +1264,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/cmdr-chara/blood-anything"><img src="https://github.com/cmdr-chara.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/cmdr-chara/blood-anything"><b>Blood Anything</b></a><br>
-<img src="assets/drops/drop-dark.png" height="44" align="middle" alt="21 stars"> <b>21</b><br>
+<img src="assets/drops/drop-dark.png" height="44" align="middle" alt="26 stars"> <b>26</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-anything.png?v=f6de7df83b6f" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.3.0</code> today</sub><br>
 <sub>A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code.</sub>
@@ -1319,7 +1319,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/yuseferi/blood-lychee"><img src="https://github.com/yuseferi.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/yuseferi/blood-lychee"><b>blood-lychee</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-lychee.png?v=17c24eaaf1d6" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-lychee.png?v=76337585bc79" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Finds broken links between files and headings in Markdown, without using the network. Written in Blood.</sub>
 </td>
 </tr>
@@ -1336,8 +1336,8 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/yuseferi/blood-repocheck"><img src="https://github.com/yuseferi.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/yuseferi/blood-repocheck"><b>blood-repocheck</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-repocheck.png?v=17c24eaaf1d6" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> today</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-repocheck.png?v=76337585bc79" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.1</code> today</sub><br>
 <sub>Checks workflows, Dockerfiles and Markdown links of a repository in one run. Written in Blood.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -1425,7 +1425,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/blood"><img src="assets/blood-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/blood"><b>Blood</b></a><br>
-<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="10.7k stars"> <b>10.7k</b><br>
+<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="10.8k stars"> <b>10.8k</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood.png?v=00bfc78df5ef" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.0.23</code> today</sub><br>
 <sub>The official repository: the self-hosting compiler, standard library, first-party packages and apps, and the issue tracker.</sub>
