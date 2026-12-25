@@ -69,6 +69,7 @@
       "category": "Programs",
       "subcategory": "Command Line",
       "url": "https://github.com/OneNoted/blood-lantern",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-lantern/HEAD/site/mark.svg",
       "description": "A local full-text search engine for source trees, manuals and archives, with saved indexes."
     },
     {
@@ -76,6 +77,7 @@
       "category": "Programs",
       "subcategory": "Command Line",
       "url": "https://github.com/Mvrxel/bloody-mrkdwn",
+      "image": "https://raw.githubusercontent.com/Mvrxel/bloody-mrkdwn/HEAD/assets/icon.svg",
       "description": "A fast CommonMark to HTML renderer that matches every CommonMark 0.31.2 example."
     },
     {
@@ -90,6 +92,7 @@
       "category": "Programs",
       "subcategory": "Command Line",
       "url": "https://github.com/OneNoted/blood-quarry",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-quarry/HEAD/site/mark.svg",
       "description": "A small relational database that runs SQL queries over CSV files."
     },
     {
@@ -111,6 +114,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-atoll",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-atoll/HEAD/site/mark.svg",
       "description": "Builds, inspects and checks FAT disk images in regular files."
     },
     {
@@ -125,6 +129,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/ryuzcorp/blade",
+      "image": "https://raw.githubusercontent.com/ryuzcorp/blade/HEAD/docs/logo.svg",
       "description": "A proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps in PsychoScript, on one machine or on several sharing an S3 bucket."
     },
     {
@@ -139,6 +144,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/QAInsights/blood-jmeter-poc",
+      "image": "https://raw.githubusercontent.com/QAInsights/blood-jmeter-poc/HEAD/site/icon-512.png",
       "description": "A proof-of-concept load-test runner that takes Apache JMeter .jmx plans and writes .jtl results."
     },
     {
@@ -174,6 +180,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-etch",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-etch/HEAD/site/touch.png",
       "description": "A workshop for two-layer printed circuit boards, with routing, clearance checks and KiCad exchange."
     },
     {
@@ -181,6 +188,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-farad",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-farad/HEAD/site/mark.svg",
       "description": "A circuit simulator for exploring small analog designs described in text files."
     },
     {
@@ -188,6 +196,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-hearth",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-hearth/HEAD/site/mark.svg",
       "description": "A WebAssembly workbench that traces exported values to the instructions and file offsets that produced them."
     },
     {
@@ -195,6 +204,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/terror/ichor",
+      "image": "https://raw.githubusercontent.com/terror/ichor/HEAD/www/public/favicon.svg",
       "description": "A JavaScript engine in pure Blood."
     },
     {
@@ -202,6 +212,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-kestrel",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-kestrel/HEAD/site/icon.svg",
       "description": "Tools for assembling, linking and testing small RISC-V firmware images."
     },
     {
@@ -209,6 +220,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-lode",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-lode/HEAD/site/touch.png",
       "description": "An offline reader for Git history and object files."
     },
     {
@@ -216,6 +228,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-ridgeline",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-ridgeline/HEAD/site/mark.svg",
       "description": "A terrain workbench for elevation grids, with catchments, contours, routes and lines of sight."
     },
     {
@@ -223,6 +236,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-rivet",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-rivet/HEAD/site/icon.svg",
       "description": "A parametric solid modeler for parts, assemblies and technical drawings, with STL export."
     },
     {
@@ -230,6 +244,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-shuttle",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-shuttle/HEAD/site/touch.png",
       "description": "A grammar toolkit that generates standalone Blood parsers and helps debug LR conflicts."
     },
     {
@@ -251,6 +266,7 @@
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/eznix86/undermind",
+      "image": "https://raw.githubusercontent.com/eznix86/undermind/HEAD/art/logo.png",
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
     },
     {
@@ -258,6 +274,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/anomalyco/crypt",
+      "image": "https://raw.githubusercontent.com/anomalyco/crypt/HEAD/site/public/icon-192.png",
       "description": "Anomaly's local-first email client for the desktop and browser, with an MCP server."
     },
     {
@@ -265,6 +282,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/OneNoted/blood-daybook",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-daybook/HEAD/site/touch.png",
       "description": "A local calendar planner that combines iCalendar schedules and finds meeting times across time zones."
     },
     {
@@ -272,6 +290,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/OneNoted/blood-folio",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-folio/HEAD/site/mark.svg",
       "description": "An offline spreadsheet with a browser editor and command line that exchanges live formulas with XLSX and ODS."
     },
     {
@@ -293,6 +312,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/OneNoted/blood-nightjar",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-nightjar/HEAD/site/mark.svg",
       "description": "A public transport journey planner that runs locally on GTFS timetables."
     },
     {
@@ -300,6 +320,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/ferdousbhai/omashop",
+      "image": "https://raw.githubusercontent.com/ferdousbhai/omashop/HEAD/share/omashop.svg",
       "description": "A native shopping app and CLI for Linux (Vulkan) and macOS (Metal) featuring 100 vetted animal-free picks, clipboard and screen-snip visual search across Shopify Global Catalog, local price-drop and delivery alerts, and native Shop checkout."
     },
     {
@@ -307,6 +328,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/saeedvaziry/pipedown",
+      "image": "https://raw.githubusercontent.com/saeedvaziry/pipedown/HEAD/assets/logo.png",
       "description": "A macOS app that mutes every microphone when you squeeze your AirPods stem, in any app."
     },
     {
@@ -314,6 +336,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/Den1zzDev/qr.den1zz.dev",
+      "image": "https://raw.githubusercontent.com/Den1zzDev/qr.den1zz.dev/HEAD/packages/qr-frontend/web/favicon.svg",
       "description": "A client-side QR code studio compiled to WebAssembly, with custom styling, contrast checks, PNG/SVG export, and offline PWA support."
     },
     {
@@ -328,6 +351,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/turdutra/venna",
+      "image": "https://raw.githubusercontent.com/turdutra/venna/HEAD/assets/venna-logo.png",
       "description": "A self-hosted feed reader: streams served as RSS, taste profiles per stream with an LLM judge, feeds from pages without RSS, an MCP server and a Homarr widget. Feed addresses never reach an LLM or agent."
     },
     {
@@ -335,6 +359,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/adonm/vixen",
+      "image": "https://raw.githubusercontent.com/adonm/vixen/HEAD/assets/vixen.svg",
       "description": "An experimental web browser for reading, with its own HTML, CSS and JavaScript engines."
     },
     {
@@ -342,6 +367,7 @@
       "category": "Programs",
       "subcategory": "Productivity",
       "url": "https://github.com/shivkodam/whats-filling-my-mac",
+      "image": "https://raw.githubusercontent.com/shivkodam/whats-filling-my-mac/HEAD/docs/icon.png",
       "description": "See what's filling up your Mac, explained in plain words. It can't delete anything."
     },
     {
@@ -349,6 +375,7 @@
       "category": "Programs",
       "subcategory": "Media",
       "url": "https://github.com/saahiyo/BloodMesh",
+      "image": "https://raw.githubusercontent.com/saahiyo/BloodMesh/HEAD/docs/icon.svg",
       "description": "Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly."
     },
     {
@@ -363,6 +390,7 @@
       "category": "Programs",
       "subcategory": "Media",
       "url": "https://github.com/OneNoted/blood-galley",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-galley/HEAD/site/mark.svg",
       "description": "A typesetting engine that turns manuscripts into paginated, searchable PDFs."
     },
     {
@@ -370,6 +398,7 @@
       "category": "Programs",
       "subcategory": "Media",
       "url": "https://github.com/OneNoted/blood-groove",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-groove/HEAD/site/icon.svg",
       "description": "A lossless audio workstation that encodes and decodes FLAC and edits recordings down to individual samples."
     },
     {
@@ -377,6 +406,7 @@
       "category": "Programs",
       "subcategory": "Media",
       "url": "https://github.com/OneNoted/blood-optic",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-optic/HEAD/site/icon.svg",
       "description": "A raster engine and image compositor driven by a text scene language."
     },
     {
@@ -391,6 +421,7 @@
       "category": "Programs",
       "subcategory": "Media",
       "url": "https://github.com/OneNoted/blood-soundloom",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-soundloom/HEAD/site/icon.svg",
       "description": "A text score sequencer and synthesizer that renders music to audio."
     },
     {
@@ -405,6 +436,7 @@
       "category": "Programs",
       "subcategory": "Games",
       "url": "https://github.com/OneNoted/blood-apogee",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-apogee/HEAD/site/art/icon.svg",
       "description": "A 3D mountain flight game about flying a mail courier, exported as a single offline HTML file."
     },
     {
@@ -419,6 +451,7 @@
       "category": "Programs",
       "subcategory": "Games",
       "url": "https://github.com/OneNoted/blood-bonk",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-bonk/HEAD/assets/icon.svg",
       "description": "A multiplayer incremental game about bonking a drop of blood, compiled to WebAssembly and playable at blood.notes.supply."
     },
     {
@@ -426,6 +459,7 @@
       "category": "Programs",
       "subcategory": "Games",
       "url": "https://github.com/OneNoted/blood-cartograph",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-cartograph/HEAD/site/static/icon.svg",
       "description": "A single-player sailing and trading game set in a deterministic island world, playable offline in the browser."
     },
     {
@@ -440,6 +474,7 @@
       "category": "Programs",
       "subcategory": "Games",
       "url": "https://github.com/Hona/marrow",
+      "image": "https://raw.githubusercontent.com/Hona/marrow/HEAD/assets/brand/marrow-icon-256.png",
       "description": "A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric."
     },
     {
@@ -461,6 +496,7 @@
       "category": "Programs",
       "subcategory": "Demos & Examples",
       "url": "https://github.com/OneNoted/blood-firefly",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-firefly/HEAD/site/touch.png",
       "description": "A headless 16-bit computer with 4,096 words of RAM that you can step one instruction at a time."
     },
     {
@@ -475,6 +511,7 @@
       "category": "Programs",
       "subcategory": "Demos & Examples",
       "url": "https://github.com/OneNoted/blood-fulcrum",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-fulcrum/HEAD/site/assets/icon.svg",
       "description": "A 2D rigid body physics engine and interactive mechanics workshop that runs offline in the browser."
     },
     {
@@ -496,6 +533,7 @@
       "category": "Programs",
       "subcategory": "Demos & Examples",
       "url": "https://github.com/OneNoted/blood-spruce",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-spruce/HEAD/site/mark.svg",
       "description": "A scripting language with a bytecode compiler, stack machine and diagnostics."
     },
     {
@@ -514,12 +552,14 @@
       "name": "bgpu",
       "category": "Libraries",
       "url": "https://github.com/Joseluk/bgpu",
+      "image": "https://raw.githubusercontent.com/Joseluk/bgpu/HEAD/assets/icon.svg",
       "description": "An early port of wgpu to pure Blood. It translates WGSL to IR but can't draw yet."
     },
     {
       "name": "Blood Native",
       "category": "Libraries",
       "url": "https://github.com/erkamyaman/blood-native",
+      "image": "https://raw.githubusercontent.com/erkamyaman/blood-native/HEAD/assets/icon.svg",
       "description": "An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native's renderer, and Expo runs and builds the app."
     },
     {
@@ -580,6 +620,7 @@
       "name": "blood-earcut",
       "category": "Libraries",
       "url": "https://github.com/lassenordahl/blood-earcut",
+      "image": "https://raw.githubusercontent.com/lassenordahl/blood-earcut/HEAD/site/preview/apple-touch-icon.png",
       "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
     },
     {
@@ -664,6 +705,7 @@
       "name": "blood-oath",
       "category": "Libraries",
       "url": "https://github.com/baronunread/blood-oath",
+      "image": "https://raw.githubusercontent.com/baronunread/blood-oath/HEAD/docs/public/favicon.svg",
       "description": "Accounts and sign-in for Blood apps, in the spirit of Better Auth: passwords, sessions and GitHub sign-in in your own SQLite or PostgreSQL. Early, not for production."
     },
     {
@@ -724,6 +766,7 @@
       "name": "Blood2D",
       "category": "Libraries",
       "url": "https://github.com/sapatevaibhav/blood2D",
+      "image": "https://raw.githubusercontent.com/sapatevaibhav/blood2D/HEAD/assets/icon.svg",
       "description": "A code-first 2D game framework for Android in Blood, with pure-Blood Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound."
     },
     {
@@ -754,12 +797,14 @@
       "name": "bloodvh",
       "category": "Libraries",
       "url": "https://github.com/lassenordahl/bloodvh",
+      "image": "https://raw.githubusercontent.com/lassenordahl/bloodvh/HEAD/site/preview/apple-touch-icon.png",
       "description": "A mesh BVH for raycasts, mouse picking, closest points and collision tests, with scenes of many meshes and a browser demo."
     },
     {
       "name": "blu",
       "category": "Libraries",
       "url": "https://github.com/cortesi/blu",
+      "image": "https://raw.githubusercontent.com/cortesi/blu/HEAD/sandbox/web/mark.svg",
       "description": "An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine."
     },
     {
@@ -802,6 +847,7 @@
       "name": "gdblood",
       "category": "Libraries",
       "url": "https://github.com/Den1zzDev/gdblood",
+      "image": "https://raw.githubusercontent.com/Den1zzDev/gdblood/HEAD/assets/gdblood.svg",
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
     },
     {
@@ -826,6 +872,7 @@
       "name": "Inboxjot for Blood",
       "category": "Libraries",
       "url": "https://github.com/inboxjot/inboxjot-blood",
+      "image": "https://inboxjot.com/favicon.svg",
       "description": "An experimental SDK for the Inboxjot email API: send mail, manage contacts and campaigns, read inboxes and verify webhooks."
     },
     {
@@ -856,6 +903,7 @@
       "name": "parla",
       "category": "Libraries",
       "url": "https://github.com/parlajs/parla-blood",
+      "image": "https://raw.githubusercontent.com/parlajs/parla-blood/HEAD/.github/assets/icon.svg",
       "description": "Experimental typed i18n: a macro reads ICU or MessageFormat 2 messages at compile time, with plurals and number grouping for each locale."
     },
     {
@@ -868,12 +916,14 @@
       "name": "PsychoScript",
       "category": "Libraries",
       "url": "https://github.com/anomalyco/psychoscript/tree/HEAD/blood",
+      "image": "https://raw.githubusercontent.com/anomalyco/psychoscript/HEAD/website/site/art/favicon.svg",
       "description": "The pure-Blood version of Anomaly's confined, resumable JavaScript interpreter, with a CLI and C library."
     },
     {
       "name": "Pulse",
       "category": "Libraries",
       "url": "https://github.com/michidk/pulse",
+      "image": "https://raw.githubusercontent.com/michidk/pulse/HEAD/site/icon.svg",
       "description": "A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse."
     },
     {
@@ -887,6 +937,7 @@
       "name": "Strata",
       "category": "Libraries",
       "url": "https://github.com/OneNoted/blood-strata",
+      "image": "https://raw.githubusercontent.com/OneNoted/blood-strata/HEAD/site/touch.png",
       "description": "A power-cut tolerant NOR flash journal for sensor readings, with a small file store."
     },
     {
@@ -905,6 +956,7 @@
       "name": "totem",
       "category": "Libraries",
       "url": "https://github.com/neiii/blood-totem",
+      "image": "https://raw.githubusercontent.com/neiii/blood-totem/HEAD/assets/icon.svg",
       "description": "An unofficial port of TOTEMui: 13 inputs and 31 readouts for native windows, including faders, encoders, meters and scopes, drawn with Blood's ui package."
     },
     {
@@ -1019,12 +1071,14 @@
       "name": "ERipGrep",
       "category": "Tooling",
       "url": "https://github.com/RoiSoleil/eripgrep",
+      "image": "https://raw.githubusercontent.com/RoiSoleil/eripgrep/HEAD/bundles/org.eclipse.eripgrep/icons/eripgrep.svg",
       "description": "Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace with preview and file filters. Auto mode prefers bgrep."
     },
     {
       "name": "paint2blood",
       "category": "Tooling",
       "url": "https://github.com/haalp/paint2blood",
+      "image": "https://raw.githubusercontent.com/haalp/paint2blood/HEAD/assets/icon.png",
       "description": "Ports pure Python, Go, TypeScript and Rust functions to Blood, checks each against the original and benchmarks both. Written in Blood."
     },
     {
